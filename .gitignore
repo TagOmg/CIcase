@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+\320\237\321\200\320\276\320\277\321\203\321\201\320\272\320\270.png
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
